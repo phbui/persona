@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this work, please cite the paper.
+title: "LLMs Can Be Judgy Too: code for reinforcement learning with a fine-tuned language model as the judge"
+type: software
+authors:
+  - family-names: Bui
+    given-names: Philip
+    email: phi.bui@nyu.edu
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: https://github.com/phbui/persona
+preferred-citation:
+  type: report
+  title: "LLMs Can Be Judgy Too: Fine-Tuning Language Models for Reinforcement Learning with Human Feedback"
+  authors:
+    - family-names: Bui
+      given-names: Philip
+  institution:
+    name: Tufts University
+  year: 2025
+  month: 5
+  url: https://www.are.na/block/36403350

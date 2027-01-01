@@ -1,29 +1,10 @@
-Project Overview:
+# Face module
 
-- ai:
-  Houses the classes that run the AI
+This is the code of the paper. Set-up, run steps and results are in the [main README](../README.md).
 
-- data:
-  Houses the inputs and outputs of the system
-
-- models:
-  Houses the trained RL model and fine-tuned PPO model
-
-- ui:
-  Houses the UI code for human feedback training, automated fine-tuned LLM training, and exploitation (called novel generation)
-
-How to Run:
-
-- Requirements:
-  Atleast 16 GB VRAM
-  Preferably 32 GB VRAM NVIDIA GPU
-
-- Libraries:
-  pip install -r requimrents.txt
-
-- Secret Keys:
-  Create a .env file at the root of the project with a Hugging Face key (hf_key=...)
-
-- Running:
-  pyhton app.py
-  (The different UI interactions are guided by the wizard)
+- `app.py` starts the training wizard. Run it from this folder, because the code reads `data/` and `models/` relative to the current folder.
+- `ai/` holds the state encoder, the reward model and the Proximal Policy Optimization (PPO) policy.
+- `ui/` holds the screens for human feedback, automated training and generation.
+- `data/` holds the character, the 30 situations, the reward curves and the drawings of the three models.
+- `models/` appears on the first run. It receives the trained policies and the adapters of the reward model.
+- `data_analysis.py` summarises a survey export placed in `data/responses/`.

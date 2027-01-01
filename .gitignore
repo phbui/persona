@@ -4,3 +4,11 @@ secret_keys/*
 *.env
 persona/src/data/saved
 __pycache__
+*.pyc
+.venv/
+.vscode/
+.idea/
+# Made by a run of the face module, and not distributed
+face/models/
+face/data/generated/
+face/data/responses/

@@ -1,84 +1,98 @@
+# Python 3.11 on Linux with an NVIDIA GPU. Install with: pip install -r requirements.txt
+# The language model also needs flash_attn, which builds against the installed torch:
+#   pip install flash_attn==2.7.4.post1 --no-build-isolation
+
+# Imported by the code (neo4j and pytest serve the speech module)
 accelerate==1.3.0
+bitsandbytes==0.45.2
+datasets==3.2.0
+matplotlib==3.10.0
+neo4j==5.28.1
+numpy==1.23.5
+pandas==2.2.3
+peft==0.14.0
+py-feat==0.6.2
+PyQt6==6.8.1
+pytest==8.3.4
+python-dotenv==1.0.1
+torch==2.5.1
+transformers==4.49.0
+
+# Needed by the packages above
 aiohappyeyeballs==2.4.4
 aiohttp==3.11.11
 aiosignal==1.3.2
-annotated-types==0.7.0
 attrs==25.1.0
-beautifulsoup4==4.12.3
-bitsandbytes==0.45.2
-Brotli @ file:///croot/brotli-split_1736182456865/work
-certifi @ file:///croot/certifi_1734473278428/work/certifi
-charset-normalizer @ file:///croot/charset-normalizer_1721748349566/work
-click==8.1.8
+av==14.2.0
+celluloid==0.2.0
+certifi==2024.12.14
+charset-normalizer==3.3.2
 contourpy==1.3.1
 cycler==0.12.1
-datasets==3.2.0
 dill==0.3.8
-dm_engine @ file:///path/to/dungeon-master/llm
-e==1.4.5
-einops==0.8.0
-filelock @ file:///croot/filelock_1700591183607/work
+easing-functions==1.0.4
+filelock==3.13.1
 fonttools==4.56.0
 frozenlist==1.5.0
 fsspec==2024.9.0
-gmpy2 @ file:///croot/gmpy2_1738085463648/work
-google==3.0.0
-hjson==3.1.0
+h5py==3.13.0
 huggingface-hub==0.28.1
-idna @ file:///croot/idna_1714398848350/work
-Jinja2 @ file:///croot/jinja2_1737760107953/work
+idna==3.7
+imageio==2.37.0
+importlib_resources==6.5.2
+iniconfig==2.0.0
+Jinja2==3.1.5
 joblib==1.4.2
 kiwisolver==1.4.8
-MarkupSafe @ file:///croot/markupsafe_1736366905094/work
-matplotlib==3.10.0
-mpi4py==4.0.2
-mplcursors==0.6
-mpmath @ file:///croot/mpmath_1690848262763/work
-msgpack==1.1.0
+kornia==0.8.0
+kornia_rs==0.1.8
+lazy_loader==0.4
+lxml==5.3.1
+MarkupSafe==2.1.3
+mpmath==1.3.0
 multidict==6.1.0
 multiprocess==0.70.16
-networkx @ file:///croot/networkx_1737039604450/work
-ninja==1.11.1.3
-nltk==3.9.1
-numpy @ file:///home/conda/feedstock_root/build_artifacts/numpy_1737331065203/work/dist/numpy-2.2.2-cp311-cp311-linux_x86_64.whl#sha256=6384aec253ac1c4a8e4c91c88343657bb0a58927963bd1b7fad53f09d3fa122a
-nvidia-ml-py==12.570.86
+networkx==3.4.2
+nibabel==5.3.2
+nilearn==0.11.1
+nltools==0.5.1
+numexpr==2.8.4
 packaging==24.2
-pandas==2.2.3
-pillow @ file:///home/conda/feedstock_root/build_artifacts/pillow_1735929690690/work
+pillow==11.1.0
+pluggy==1.5.0
 propcache==0.2.1
-protobuf==5.29.3
 psutil==6.1.1
-py-cpuinfo==9.0.0
 pyarrow==19.0.0
-pydantic==2.10.6
-pydantic_core==2.27.2
+pynv==0.3
 pyparsing==3.2.1
-PySocks @ file:///work/ci_py311/pysocks_1676822712504/work
+PyQt6-Qt6==6.8.2
+PyQt6_sip==13.10.0
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
 pytz==2025.1
-PyYAML @ file:///croot/pyyaml_1728657952215/work
+PyWavelets==1.8.0
+PyYAML==6.0.2
 regex==2024.11.6
-requests @ file:///croot/requests_1730999120400/work
+requests==2.32.3
 safetensors==0.5.2
+scikit-image==0.24.0
 scikit-learn==1.6.1
-scipy==1.15.1
+scipy==1.10.1
 seaborn==0.13.2
-sentence-transformers==3.4.1
-sentencepiece==0.2.0
 six==1.17.0
-soupsieve==2.6
 sympy==1.13.1
 threadpoolctl==3.5.0
+tifffile==2025.2.18
 tokenizers==0.21.0
-torch==2.5.1
-torchaudio==2.5.1
 torchvision==0.20.1
 tqdm==4.67.1
-transformers==4.48.3
 triton==3.1.0
-typing_extensions @ file:///croot/typing_extensions_1734714854207/work
+typing_extensions==4.12.2
 tzdata==2025.1
-urllib3 @ file:///croot/urllib3_1737133630106/work
+urllib3==2.3.0
+xgboost==2.1.4
 xxhash==3.5.0
 yarl==1.18.3
+
+# Needed to build flash_attn
+setuptools==75.8.0
+wheel==0.45.1
